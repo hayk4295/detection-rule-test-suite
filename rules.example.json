@@ -1,0 +1,18 @@
+[
+  {
+    "id": "backup-stale",
+    "all": [
+      {"field": "kind", "op": "eq", "value": "backup_status"},
+      {"field": "age_hours", "op": "gte", "value": 24}
+    ],
+    "evidence": ["system", "age_hours"]
+  },
+  {
+    "id": "audit-export-paused",
+    "all": [
+      {"field": "kind", "op": "eq", "value": "audit_export"},
+      {"field": "state", "op": "eq", "value": "paused"}
+    ],
+    "evidence": ["system", "state", "reason"]
+  }
+]

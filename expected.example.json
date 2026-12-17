@@ -1,0 +1,5 @@
+[
+  {"rule":"backup-stale","event":"e-02","evidence":{"system":"fictional-b","age_hours":24}},
+  {"rule":"backup-stale","event":"e-03","evidence":{"system":"fictional-c","age_hours":31}},
+  {"rule":"audit-export-paused","event":"e-04","evidence":{"system":"fictional-a","state":"paused","reason":"maintenance-window"}}
+]

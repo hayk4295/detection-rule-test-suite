@@ -1,0 +1,6 @@
+{"id":"e-01","fields":{"kind":"backup_status","system":"fictional-a","age_hours":23}}
+{"id":"e-02","fields":{"kind":"backup_status","system":"fictional-b","age_hours":24}}
+{"id":"e-03","fields":{"kind":"backup_status","system":"fictional-c","age_hours":31}}
+{"id":"e-04","fields":{"kind":"audit_export","system":"fictional-a","state":"paused","reason":"maintenance-window"}}
+{"id":"e-05","fields":{"kind":"audit_export","system":"fictional-b","state":"active","reason":null}}
+{"id":"e-06","fields":{"kind":"other_metric","system":"fictional-a","age_hours":36}}
